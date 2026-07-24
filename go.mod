@@ -1,3 +1,3 @@
-module github.com/k2-fsa/sherpa-onnx-go-linux
+module github.com/nanzm/sherpa-onnx-go-linux
 
 go 1.17
